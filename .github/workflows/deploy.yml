@@ -15,7 +15,7 @@ jobs:
 
     strategy:
       matrix:
-        node-version: [20.x]
+        node-version: [22.x]
         # See supported Node.js release schedule at https://nodejs.org/en/about/releases/
 
     env:
@@ -36,7 +36,7 @@ jobs:
       - name: Install dependencies
         run: |
           npm ci
-          npm install -g aws-cdk          
+          npm install -g aws-cdk@2.1153.0
           aws --version
           cdk --version
 
