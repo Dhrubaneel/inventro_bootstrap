@@ -12,7 +12,7 @@ export class LambdaFunction extends Construct {
 
     this.function = new lambda.Function(this, 'LambdaFunction', {
       functionName: props.functionName,
-      runtime: props.runtime || lambda.Runtime.NODEJS_22_X, // default runtime if not passed
+      runtime: props.runtime || lambda.Runtime.NODEJS_26_X, // default runtime if not passed
       handler: props.handler,
       code: lambda.Code.fromAsset(props.codePath),
       environment: props.environment,
